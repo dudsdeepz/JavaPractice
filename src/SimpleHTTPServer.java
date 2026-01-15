@@ -14,8 +14,7 @@ public class SimpleHTTPServer {
             try (Socket socket = server.accept()) {
                 Date today = new Date();
                 String httpResponse = "HTTP/1.1 200 OK\r\n\r\n" + today;
-                socket.getOutputStream()
-                        .write(httpResponse.getBytes("UTF-8"));
+                socket.getOutputStream().write(httpResponse.getBytes("UTF-8"));
             }
             // spin forever
         }
